@@ -1,0 +1,4 @@
+@EndUserText.label: 'Service Definition for Travel Booking'
+define service ZUI_RAP_BOOK_BK {
+  expose ZI_RAP_BOOK_BK;
+}

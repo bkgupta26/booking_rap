@@ -1,0 +1,26 @@
+managed;// implementation in class zbp_i_rap_book_bk unique;
+//strict ( 2 );
+
+define behavior for ZI_RAP_BOOK_BK //alias <alias_name>
+persistent table zrap_book_bk
+lock master
+//authorization master ( instance )
+//etag master <field_name>
+{
+  create; // ( authorization : global );
+  update;
+  delete;
+  field ( readonly: update ) Travel_Id, Booking_Id;
+  mapping for zrap_book_bk
+    {
+      Travel_Id     = travel_id;
+      Booking_Id    = booking_id;
+      Booking_Date  = booking_date;
+      Customer_Id   = customer_id;
+      Carrier_Id    = carrier_id;
+      Connection_Id = connection_id;
+      Flight_Date   = flight_date;
+      Flight_Price  = flight_price;
+      Currency_Code = currency_code;
+    }
+}
